@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894860016413",
+    "project_id": "inovagab-c9add",
+    "storage_bucket": "inovagab-c9add.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894860016413:android:7f758db6dbc5e064157ff4",
+        "android_client_info": {
+          "package_name": "com.fiap.inovagab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDquX4mFp3T6MWHOg5SO2gEsba5daghIMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
